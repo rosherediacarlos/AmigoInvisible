@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#39345d">
+    <title>Una pequeña sorpresa para ti ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="sky" id="sky" aria-hidden="true"></div>
+
+    <audio id="music" loop preload="none">
+        <source src="navidad.mp3" type="audio/mpeg">
+        Tu navegador no admite audio.
+    </audio>
+
+    <main>
+        <div class="top-decoration">✧ ❄ ✧ ❄ ✧</div>
+
+        <h1>Una pequeña sorpresa<br>para ti</h1>
+
+        <p class="intro">
+            Hay personas que llegan a nuestra vida y,
+            sin hacer demasiado ruido, consiguen
+            convertirse en alguien especial.
+            <br>
+            Y hoy quería compartir contigo un pequeño
+            rincón lleno de magia. 💗
+        </p>
+
+        <div class="tree-container">
+            <div class="tree-star">⭐</div>
+            <div class="tree">🎄</div>
+        </div>
+
+        <button class="music-button" id="musicButton" type="button">
+            🎵 Encender la música
+        </button>
+
+        <section class="envelope-section">
+            <h2 class="section-title">Un pequeño detalle para ti</h2>
+            <p class="section-subtitle">
+                Hay algo que me gustaría contarte... 💌
+            </p>
+
+            <button
+                class="envelope-button"
+                id="envelopeButton"
+                type="button"
+                aria-label="Abrir la carta"
+                aria-expanded="false">
+
+                <div class="envelope" id="envelope">
+                    <div class="envelope-body"></div>
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-seal">♥</div>
+                </div>
+
+                <div class="envelope-hint" id="envelopeHint">
+                    ✨ Pulsa el sobre para descubrir tu sorpresa ✨
+                </div>
+            </button>
+        </section>
+
+        <footer>
+            <div class="footer-stars">✧ ⭐ ✧</div>
+            Este pequeño mundo ha sido creado
+            especialmente para ti, con mucho cariño.
+            <div class="footer-emojis">🎄 🧸 ❄️</div>
+        </footer>
+    </main>
+
+    <div class="modal-overlay" id="letterModal" aria-hidden="true">
+        <article
+            class="modal-card"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="letterTitle">
+
+            <button
+                class="close-button"
+                id="closeModal"
+                type="button"
+                aria-label="Cerrar carta">×</button>
+
+            <div class="modal-decoration">✧ ❄ ✧</div>
+
+            <h2 id="letterTitle">Una pequeña sorpresa para ti</h2>
+
+            <p>
+                Hay personas que llegan a nuestra vida y,
+                sin hacer demasiado ruido (aunque ese no es
+                precisamente tu caso, con esa voz tan bonita
+                que tienes y lo bien y dulcemente que cantas),
+                consiguen convertirse en alguien especial.
+            </p>
+
+            <p>
+                Hoy quería regalarte un pequeño rincón de magia,
+                algo preparado con mucho cariño y pensado
+                especialmente para ti. 🎄💗
+            </p>
+
+            <p>
+                Quiero darte las gracias por tu amistad,
+                por los momentos compartidos, por las sonrisas
+                y, simplemente, por ser como eres.
+            </p>
+
+            <p>
+                Quizás no sea un gran regalo y no haya tenido
+                mucho tiempo para prepararlo, pero lo he hecho
+                con muchísima ilusión y todo mi cariño.
+            </p>
+
+            <p>
+                Espero que nunca te falten motivos para seguir
+                cantando, dibujando y creando arte a tu manera,
+                pero, sobre todo, para seguir siendo tú:
+                esa chica tan especial que, con un mensaje,
+                un audio, una foto, un dibujo o una canción,
+                consigue alegrarme el día.
+            </p>
+
+            <p class="special">
+                Nunca olvides lo especial que eres. 🧸
+            </p>
+
+            <p>
+                Te deseo una Navidad llena de magia,
+                felicidad y momentos preciosos.
+            </p>
+
+            <p class="signature">
+                Con mucho cariño de ChachiC. ❤️
+                <br><br>
+            </p>
+
+            <div class="modal-bottom">✨ 🎄 💗</div>
+        </article>
+    </div>
+</body>
+</html>
